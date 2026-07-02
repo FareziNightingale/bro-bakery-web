@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://brobakery.id";
+  const baseUrl = "https://brobakery.vercel.app";
 
   const lastModified = new Date();
 
