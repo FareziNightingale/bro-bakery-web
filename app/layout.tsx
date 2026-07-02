@@ -1,55 +1,49 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
+const siteUrl = "https://brobakery.vercel.app";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://brobakery.id"),
+  metadataBase: new URL(siteUrl),
 
   title: {
-    default: "BRO Bakery & Cake | Fresh • Premium • Homemade",
+    default: "BRO Bakery & Cake | Bakery Premium Kalideres Jakarta Barat",
     template: "%s | BRO Bakery & Cake",
   },
 
   description:
-    "BRO Bakery & Cake menyediakan roti fresh, cake premium, snack box, hampers, dan berbagai produk bakery berkualitas di Tegal Alur, Kalideres, Jakarta Barat.",
+    "BRO Bakery & Cake adalah toko roti premium di Tegal Alur, Kalideres, Jakarta Barat yang menyediakan roti fresh setiap hari, cake ulang tahun, snack box, hampers, dan berbagai produk bakery berkualitas.",
 
   keywords: [
     "BRO Bakery",
     "BRO Bakery & Cake",
-    "Bakery Jakarta Barat",
-    "Roti Jakarta Barat",
-    "Roti Kalideres",
-    "Cake Jakarta Barat",
-    "Snack Box Jakarta Barat",
-    "Hampers Bakery",
-    "Bakery Tegal Alur",
-    "Fresh Bread",
-    "Birthday Cake",
-    "Roti Premium",
-    "Bakery Indonesia",
+    "bakery kalideres",
+    "bakery jakarta barat",
+    "toko roti kalideres",
+    "toko roti jakarta barat",
+    "roti kalideres",
+    "roti jakarta barat",
+    "cake ulang tahun jakarta barat",
+    "snack box kalideres",
+    "snack box jakarta barat",
+    "hampers bakery jakarta",
+    "bakery tegal alur",
+    "roti fresh jakarta barat",
   ],
 
-  authors: [
-    {
-      name: "BRO Bakery & Cake",
-    },
-  ],
-
+  authors: [{ name: "BRO Bakery & Cake" }],
   creator: "BRO Bakery & Cake",
-
   publisher: "BRO Bakery & Cake",
-
   applicationName: "BRO Bakery & Cake",
-
   category: "Bakery",
 
   alternates: {
-    canonical: "/",
+    canonical: siteUrl,
   },
 
   robots: {
     index: true,
     follow: true,
-
     googleBot: {
       index: true,
       follow: true,
@@ -61,53 +55,32 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
-
     locale: "id_ID",
-
-    url: "https://brobakery.id",
-
-    title: "BRO Bakery & Cake",
-
+    url: siteUrl,
+    title: "BRO Bakery & Cake | Bakery Premium Kalideres Jakarta Barat",
     siteName: "BRO Bakery & Cake",
-
     description:
-      "Fresh • Premium • Homemade. Menyediakan roti, cake, snack box, hampers, dan aneka bakery berkualitas di Jakarta Barat.",
-
+      "Roti fresh, cake premium, snack box, dan hampers bakery di Tegal Alur, Kalideres, Jakarta Barat.",
     images: [
       {
         url: "/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "BRO Bakery & Cake",
+        alt: "BRO Bakery & Cake - Bakery Premium Jakarta Barat",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-
     title: "BRO Bakery & Cake",
-
-    description:
-      "Fresh • Premium • Homemade Bakery di Jakarta Barat.",
-
+    description: "Fresh • Premium • Homemade Bakery di Kalideres Jakarta Barat.",
     images: ["/twitter-image.png"],
   },
 
   icons: {
-    icon: [
-      {
-        url: "/favicon.ico",
-      },
-    ],
-
-    apple: [
-      {
-        url: "/apple-icon.png",
-        sizes: "180x180",
-      },
-    ],
-
+    icon: [{ url: "/favicon.ico" }],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
     shortcut: "/favicon.ico",
   },
 
@@ -120,17 +93,14 @@ export const metadata: Metadata = {
   },
 
   verification: {
-    google: "ISI_NANTI_DARI_GOOGLE_SEARCH_CONSOLE",
-  },
+  google: "jdIBQv23pzp3K2nluVEPqH6dp4_-aBIqOIPqUNLi3qw",
+},
 };
 
 export const viewport: Viewport = {
   width: "device-width",
-
   initialScale: 1,
-
   themeColor: "#7a2f08",
-
   colorScheme: "light",
 };
 
