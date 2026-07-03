@@ -74,7 +74,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "BRO Bakery & Cake",
-    description: "Fresh • Premium • Homemade Bakery di Kalideres Jakarta Barat.",
+    description:
+      "Fresh • Premium • Homemade Bakery di Kalideres Jakarta Barat.",
     images: ["/twitter-image.png"],
   },
 
@@ -93,8 +94,14 @@ export const metadata: Metadata = {
   },
 
   verification: {
-  google: "jdIBQv23pzp3K2nluVEPqH6dp4_-aBIqOIPqUNLi3qw",
-},
+    google: "jdIBQv23pzp3K2nluVEPqH6dp4_-aBIqOIPqUNLi3qw",
+  },
+
+  other: {
+    "og:site_name": "BRO Bakery & Cake",
+    "application-name": "BRO Bakery & Cake",
+    "apple-mobile-web-app-title": "BRO Bakery",
+  },
 };
 
 export const viewport: Viewport = {
